@@ -177,6 +177,10 @@ a:hover { color: #fff; }
 .pied p { margin: .6rem 0 0; }
 .pied a { color: var(--texte-doux); }
 .pied a:hover { color: #fff; }
+.reseaux { display: flex; justify-content: center; gap: 1.5rem; margin-top: 1rem; }
+.reseaux a { display: inline-flex; align-items: center; gap: .45rem; text-decoration: none; }
+.reseaux svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
+.reseaux a:hover svg { fill: var(--bleu-clair); }
 
 /* Page de texte (mentions légales, 404) */
 .page-texte { max-width: 46rem; margin: 0 auto; padding: 4rem 1.25rem 5rem; }
