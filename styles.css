@@ -199,3 +199,29 @@ a:hover { color: #fff; }
   .entete nav ul { gap: 1rem; }
   .section { padding: 4.5rem 1.25rem; }
 }
+
+/* Choix de la langue (FR | EN) et bandeau qui propose l'autre langue */
+.entete nav .langues {
+  display: flex; align-items: center; gap: .55rem;
+  padding-left: 1.25rem; border-left: 1px solid rgba(77,163,255,.25);
+}
+.entete nav .langues span[aria-current] {
+  color: #fff; font-size: .85rem; font-weight: 600; letter-spacing: .12em;
+}
+.bandeau-langue {
+  position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem 1rem;
+  padding: .55rem 3rem .55rem 1.25rem;
+  background: rgba(31,123,255,.14); border-bottom: 1px solid var(--bord);
+  font-size: .9rem; color: var(--texte);
+}
+.bandeau-langue[hidden] { display: none; }
+.bandeau-langue a { font-weight: 600; }
+.bandeau-langue__fermer {
+  position: absolute; right: .6rem; top: 50%; transform: translateY(-50%);
+  background: none; border: 0; padding: .2rem .5rem; cursor: pointer;
+  color: var(--texte-doux); font-size: 1.35rem; line-height: 1;
+}
+.bandeau-langue__fermer:hover { color: #fff; }
+@media (max-width: 34rem) {
+  .entete nav .langues { padding-left: .9rem; }
+}

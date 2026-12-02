@@ -7,10 +7,14 @@
   <meta name="description" content="MatCool Games, studio indépendant français de jeux vidéo et de logiciels. Des idées aux univers.">
   <meta name="theme-color" content="#04060c">
   <link rel="canonical" href="https://matcoolgames.fr/">
+  <link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/">
+  <link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/">
+  <link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/">
   <link rel="icon" type="image/png" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:site_name" content="MatCool Games">
   <meta property="og:title" content="MatCool Games — Des idées aux univers">
   <meta property="og:description" content="Studio indépendant français de jeux vidéo et de logiciels.">
@@ -43,7 +47,7 @@
         "@id": "https://matcoolgames.fr/#site",
         "name": "MatCool Games",
         "url": "https://matcoolgames.fr/",
-        "inLanguage": "fr-FR",
+        "inLanguage": ["fr-FR", "en"],
         "publisher": { "@id": "https://matcoolgames.fr/#studio" }
       }
     ]
@@ -51,8 +55,14 @@
   </script>
   <link rel="stylesheet" href="styles.css">
   <script data-goatcounter="https://matcoolgames.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="/langue.js" defer></script>
 </head>
 <body>
+  <div class="bandeau-langue" data-proposer="en" hidden>
+    <span lang="en">This site is also available in English.</span>
+    <a href="/en/" hreflang="en" lang="en">English version →</a>
+    <button type="button" class="bandeau-langue__fermer" aria-label="Fermer">×</button>
+  </div>
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
 
   <header class="entete">
@@ -65,6 +75,7 @@
         <ul>
           <li><a href="#studio">Le studio</a></li>
           <li><a href="#contact">Contact</a></li>
+          <li class="langues"><span aria-current="true">FR</span><a href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a></li>
         </ul>
       </nav>
     </div>

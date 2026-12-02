@@ -1,11 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://matcoolgames.fr/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/"/>
+  </url>
+  <url>
+    <loc>https://matcoolgames.fr/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/"/>
   </url>
   <url>
     <loc>https://matcoolgames.fr/mentions-legales.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/mentions-legales.html"/>
+  </url>
+  <url>
+    <loc>https://matcoolgames.fr/en/legal-notice.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/mentions-legales.html"/>
   </url>
 </urlset>
