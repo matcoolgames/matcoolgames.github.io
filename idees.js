@@ -63,12 +63,15 @@
   idees = idees.filter(function (it) { return it && typeof it.t === 'string' && T.types[it.k]; }).slice(0, MAX);
 
   // Lien personnalisé envoyé par mail : ?de=pseudo pré-remplit le pseudo et indique la source dans le mail reçu.
-  var source = (new URLSearchParams(location.search).get('de') || '').trim().slice(0, 60);
+  // Le script en tête de page l'a déjà retiré de l'adresse (pour la mesure d'audience) et gardé pour l'onglet.
+  var source = new URLSearchParams(location.search).get('de') || '';
+  if (!source) { try { source = sessionStorage.getItem('mcp-de') || ''; } catch (e) { source = ''; } }
+  source = source.trim().slice(0, 60);
   if (source) pseudo.value = source;
 
   // Le lien vers l'autre langue garde le ?de= du lien personnalisé.
-  if (location.search) {
-    document.querySelectorAll('a[data-autre-langue]').forEach(function (a) { a.href = a.getAttribute('href') + location.search; });
+  if (source) {
+    document.querySelectorAll('a[data-autre-langue]').forEach(function (a) { a.href = a.getAttribute('href') + '?de=' + encodeURIComponent(source); });
   }
 
   function sauver() {
