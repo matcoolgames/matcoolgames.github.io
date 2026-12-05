@@ -5,6 +5,14 @@
 .idees__intro { color: var(--texte-doux); margin: 0 0 2rem; max-width: 42rem; }
 .idees__intro b { color: var(--texte); }
 
+/* Aperçu de MatCool Panel : l'image n'est ni recadrée ni retouchée, seulement mise à la largeur de la page. */
+.apercu { margin: 0 0 2rem; }
+.apercu__lien { position: relative; display: block; border-radius: 14px; }
+.apercu img { display: block; width: 100%; height: auto; border: 1px solid var(--bord); border-radius: 14px; background: var(--carte); box-shadow: 0 0 28px rgba(31,123,255,.18); transition: border-color .2s, box-shadow .2s; }
+.apercu__lien:hover img, .apercu__lien:focus-visible img { border-color: var(--bleu-clair); box-shadow: 0 0 32px rgba(31,123,255,.35); }
+.apercu__agrandir { position: absolute; right: .6rem; bottom: .6rem; font-size: .78rem; color: #fff; background: rgba(4,6,12,.78); border: 1px solid var(--bord); border-radius: 99px; padding: .2rem .65rem; }
+.apercu figcaption { margin-top: .65rem; font-size: .85rem; color: var(--texte-doux); }
+
 .carte { background: var(--carte); border: 1px solid var(--bord); border-radius: 14px; padding: 1.5rem 1.5rem 1.6rem; }
 .carte + .carte { margin-top: 1.25rem; }
 .carte h2 { margin: 0; font-size: 1.15rem; letter-spacing: .1em; text-transform: uppercase; color: #fff; }
@@ -71,4 +79,5 @@
   .deux { grid-template-columns: 1fr; }
   .types { margin-left: 0; }
   .carte { padding: 1.2rem 1.1rem 1.3rem; }
+  .apercu__agrandir { right: .4rem; bottom: .4rem; font-size: .68rem; padding: .12rem .5rem; }
 }
