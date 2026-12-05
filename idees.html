@@ -17,7 +17,7 @@
   <script>(function(){try{var d=new URLSearchParams(location.search).get('de');if(d!==null){sessionStorage.setItem('mcp-de',d.trim().slice(0,60));history.replaceState(null,'',location.pathname+location.hash);}}catch(e){}})();</script>
   <script data-goatcounter="https://matcoolgames.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   <script src="/langue.js" defer></script>
-  <script src="/idees.js?v=20261205-3" defer></script>
+  <script src="/idees.js?v=20261205-5" defer></script>
 </head>
 <body>
   <div class="bandeau-langue" data-proposer="en" hidden>
@@ -95,13 +95,13 @@
         </div>
       </div>
       <div class="question">
-        <div class="question__libelle" id="q-plateforme">Tu crées surtout sur…</div>
-        <div class="puces" data-g="plateforme" role="group" aria-labelledby="q-plateforme">
+        <div class="question__libelle" id="q-plateforme">Tu crées surtout sur… <small>(plusieurs choix possibles)</small></div>
+        <div class="puces" data-g="plateforme" data-multi="1" role="group" aria-labelledby="q-plateforme">
           <button type="button" class="puce" data-v="Twitch" aria-pressed="false">Twitch</button>
           <button type="button" class="puce" data-v="YouTube" aria-pressed="false">YouTube</button>
           <button type="button" class="puce" data-v="Kick" aria-pressed="false">Kick</button>
           <button type="button" class="puce" data-v="TikTok" aria-pressed="false">TikTok</button>
-          <button type="button" class="puce" data-v="Je ne streame pas" aria-pressed="false">Je ne streame pas</button>
+          <button type="button" class="puce" data-v="Je ne streame pas" data-seul="1" aria-pressed="false">Je ne streame pas</button>
         </div>
       </div>
       <div class="question">
@@ -111,7 +111,7 @@
           <button type="button" class="puce" data-v="Touch Portal" aria-pressed="false">Touch Portal</button>
           <button type="button" class="puce" data-v="Appli sur téléphone" aria-pressed="false">Appli sur téléphone</button>
           <button type="button" class="puce" data-v="Raccourcis clavier" aria-pressed="false">Raccourcis clavier</button>
-          <button type="button" class="puce" data-v="Rien" aria-pressed="false">Rien</button>
+          <button type="button" class="puce" data-v="Rien" data-seul="1" aria-pressed="false">Rien</button>
         </div>
       </div>
       <div class="question">

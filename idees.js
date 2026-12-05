@@ -146,6 +146,8 @@
       if (!p) return;
       var actif = p.getAttribute('aria-pressed') === 'true';
       if (!g.dataset.multi) g.querySelectorAll('.puce').forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      // Choix multiples : « Je ne streame pas » ou « Rien » (data-seul) exclut les autres réponses, et inversement.
+      else if (!actif) g.querySelectorAll('.puce').forEach(function (c) { if (c !== p && (p.dataset.seul || c.dataset.seul)) c.setAttribute('aria-pressed', 'false'); });
       p.setAttribute('aria-pressed', actif ? 'false' : 'true');
     });
   });
