@@ -6,7 +6,8 @@
 .idees__intro b { color: var(--texte); }
 
 /* Aperçu de MatCool Panel : l'image n'est ni recadrée ni retouchée, seulement mise à la largeur de la page. */
-.apercu { margin: 0 0 2rem; }
+.apercu { margin: 0 0 1.1rem; }
+.apercu__pourquoi { margin: 0 0 2rem; max-width: 42rem; color: var(--texte); }
 .apercu__lien { position: relative; display: block; border-radius: 14px; }
 .apercu img { display: block; width: 100%; height: auto; border: 1px solid var(--bord); border-radius: 14px; background: var(--carte); box-shadow: 0 0 28px rgba(31,123,255,.18); transition: border-color .2s, box-shadow .2s; }
 .apercu__lien:hover img, .apercu__lien:focus-visible img { border-color: var(--bleu-clair); box-shadow: 0 0 32px rgba(31,123,255,.35); }
