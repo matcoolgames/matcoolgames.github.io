@@ -28,7 +28,10 @@
       okRecontact: 'Si tu as laissé ton adresse et coché la case, je reviendrai vers toi pour la bêta.',
       errTitre: 'L\'envoi n\'a pas marché',
       errTexte: 'Pas de panique : ta liste est gardée dans ce navigateur. Réessaie dans un moment, ou écris à contact@matcoolgames.fr.',
-      errInactif: 'L\'envoi n\'est pas encore activé sur cette page. Ta liste est gardée dans ce navigateur : reviens un peu plus tard.'
+      errInactif: 'L\'envoi n\'est pas encore activé sur cette page. Ta liste est gardée dans ce navigateur : reviens un peu plus tard.',
+      apercu: 'Aperçu de MatCool Panel en grand',
+      fermer: 'Fermer (Échap)',
+      glisser: 'Fais glisser pour voir toute l\'image, ou tourne ton téléphone.'
     },
     en: {
       types: { 'Idée': '💡 Idea', 'Il me manque': '🧩 I\'m missing', 'Remarque': '💬 Comment' },
@@ -45,7 +48,10 @@
       okRecontact: 'If you left your email address and ticked the box, I will get back to you about the beta.',
       errTitre: 'Sending failed',
       errTexte: 'Don\'t worry: your list is kept in this browser. Try again in a moment, or write to contact@matcoolgames.fr.',
-      errInactif: 'Sending is not switched on for this page yet. Your list is kept in this browser: please come back a little later.'
+      errInactif: 'Sending is not switched on for this page yet. Your list is kept in this browser: please come back a little later.',
+      apercu: 'MatCool Panel preview, full size',
+      fermer: 'Close (Esc)',
+      glisser: 'Swipe to see the whole image, or turn your phone sideways.'
     }
   };
 
@@ -211,6 +217,38 @@
         afficher(false, [T.errTexte]);
       });
   });
+
+  // Aperçu du Panel : un clic l'ouvre en grand dans la page ; la croix, Échap ou un clic à côté le referme.
+  // Sans JavaScript (ou sans <dialog>), le lien ouvre simplement l'image.
+  var lien = document.querySelector('.apercu__lien');
+  if (lien && typeof HTMLDialogElement === 'function') {
+    var boite = document.createElement('dialog');
+    boite.className = 'visionneuse';
+    boite.setAttribute('aria-label', T.apercu);
+    var croix = document.createElement('button');
+    croix.type = 'button'; croix.className = 'visionneuse__fermer'; croix.textContent = '×';
+    croix.title = T.fermer; croix.setAttribute('aria-label', T.fermer);
+    var cadre = document.createElement('div'); cadre.className = 'visionneuse__cadre';
+    var grande = document.createElement('img');
+    grande.alt = lien.querySelector('img').alt; grande.width = 1920; grande.height = 830; grande.decoding = 'async';
+    var conseil = document.createElement('p'); conseil.className = 'visionneuse__conseil'; conseil.textContent = T.glisser;
+    cadre.appendChild(grande);
+    boite.appendChild(croix); boite.appendChild(conseil); boite.appendChild(cadre);
+    document.body.appendChild(boite);
+
+    lien.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return; // nouvel onglet demandé : on laisse faire
+      e.preventDefault();
+      if (!grande.src) grande.src = lien.href;
+      document.documentElement.classList.add('visionneuse-ouverte');
+      boite.showModal();
+      cadre.scrollLeft = 0;
+      croix.focus();
+    });
+    croix.addEventListener('click', function () { boite.close(); });
+    boite.addEventListener('click', function (e) { if (e.target === boite || e.target === cadre) boite.close(); });
+    boite.addEventListener('close', function () { document.documentElement.classList.remove('visionneuse-ouverte'); lien.focus(); });
+  }
 
   dessiner();
 })();
