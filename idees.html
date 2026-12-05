@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Une idée pour MatCool Panel ? — MatCool Games</title>
+  <meta name="description" content="Dis ce qui te manque au quotidien sur ton PC : tes idées aident à préparer MatCool Panel.">
+  <!-- Page accessible seulement par lien : absente du menu, du plan du site et des moteurs de recherche. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#04060c">
+  <!-- L'adresse canonique sans paramètre évite que le ?de= du lien personnalisé parte dans la mesure d'audience. -->
+  <link rel="canonical" href="https://matcoolgames.fr/idees.html">
+  <link rel="icon" type="image/png" href="/assets/favicon-64.png">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/idees.css">
+  <script data-goatcounter="https://matcoolgames.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="/langue.js" defer></script>
+  <script src="/idees.js" defer></script>
+</head>
+<body>
+  <div class="bandeau-langue" data-proposer="en" hidden>
+    <span lang="en">This page is also available in English.</span>
+    <a href="/en/ideas.html" data-autre-langue hreflang="en" lang="en">English version →</a>
+    <button type="button" class="bandeau-langue__fermer" aria-label="Fermer">×</button>
+  </div>
+  <header class="entete">
+    <div class="entete__contenu">
+      <a class="entete__marque" href="/" aria-label="MatCool Games, retour à l'accueil">
+        <img src="/assets/monogramme.png" alt="" width="240" height="80">
+        <span>MatCool Games</span>
+      </a>
+      <nav aria-label="Langue">
+        <ul>
+          <li class="langues"><span aria-current="true">FR</span><a href="/en/ideas.html" data-autre-langue hreflang="en" lang="en" aria-label="English version">EN</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="idees">
+    <h1 class="section__titre">Une idée pour MatCool Panel ?</h1>
+    <hr class="section__filet">
+    <p class="idees__intro">
+      MatCool Panel transforme un écran de ton PC, ou un petit écran tactile, en <b>panneau de boutons</b>, sans matériel à acheter.
+      Il est en préparation : dis-moi <b>ce qui te manque au quotidien</b>, en live, en jeu ou au travail.
+      Écris une idée, appuie sur <b>Entrée</b>, passe à la suivante. Même en trois mots.
+    </p>
+
+    <section class="carte" aria-labelledby="titre-idees">
+      <div class="carte__tete">
+        <h2 id="titre-idees">Tes idées</h2>
+        <span class="compte" id="compte" aria-live="polite">0 idée</span>
+        <div class="types" role="group" aria-label="Type de la prochaine ligne">
+          <button type="button" class="type" data-k="Idée" aria-pressed="true">💡 Idée</button>
+          <button type="button" class="type" data-k="Il me manque" aria-pressed="false">🧩 Il me manque</button>
+          <button type="button" class="type" data-k="Remarque" aria-pressed="false">💬 Remarque</button>
+        </div>
+      </div>
+      <ul class="liste" id="liste"></ul>
+      <div class="ajout">
+        <input id="saisie" maxlength="300" placeholder="+ Nouvelle idée (Entrée)" autocomplete="off" enterkeyhint="enter" aria-label="Nouvelle idée">
+        <button type="button" id="ajouter">Ajouter</button>
+      </div>
+      <p class="exemples">Exemples : « un bouton pour couper mon micro », « un prompteur », « lancer un sondage vite fait », « voir mes rendez-vous pro et perso ensemble ».</p>
+    </section>
+
+    <section class="carte" aria-labelledby="titre-situer">
+      <h2 id="titre-situer">Quatre clics pour me situer</h2>
+      <p class="sous-titre">Facultatif. Ça m'aide à comprendre d'où viennent les idées.</p>
+      <div class="question">
+        <div class="question__libelle" id="q-usage">Tu utilises ton PC surtout pour… <small>(plusieurs choix possibles)</small></div>
+        <div class="puces" data-g="usage" data-multi="1" role="group" aria-labelledby="q-usage">
+          <button type="button" class="puce" data-v="Jouer" aria-pressed="false">Jouer</button>
+          <button type="button" class="puce" data-v="Streamer ou créer des vidéos" aria-pressed="false">Streamer ou créer des vidéos</button>
+          <button type="button" class="puce" data-v="Travailler" aria-pressed="false">Travailler</button>
+          <button type="button" class="puce" data-v="Étudier" aria-pressed="false">Étudier</button>
+          <button type="button" class="puce" data-v="La vie de tous les jours" aria-pressed="false">La vie de tous les jours</button>
+        </div>
+      </div>
+      <div class="question">
+        <div class="question__libelle" id="q-plateforme">Tu crées surtout sur…</div>
+        <div class="puces" data-g="plateforme" role="group" aria-labelledby="q-plateforme">
+          <button type="button" class="puce" data-v="Twitch" aria-pressed="false">Twitch</button>
+          <button type="button" class="puce" data-v="YouTube" aria-pressed="false">YouTube</button>
+          <button type="button" class="puce" data-v="Kick" aria-pressed="false">Kick</button>
+          <button type="button" class="puce" data-v="TikTok" aria-pressed="false">TikTok</button>
+          <button type="button" class="puce" data-v="Je ne streame pas" aria-pressed="false">Je ne streame pas</button>
+        </div>
+      </div>
+      <div class="question">
+        <div class="question__libelle" id="q-outil">Aujourd'hui, pour tes raccourcis, tu utilises… <small>(plusieurs choix possibles)</small></div>
+        <div class="puces" data-g="outil" data-multi="1" role="group" aria-labelledby="q-outil">
+          <button type="button" class="puce" data-v="Stream Deck" aria-pressed="false">Stream Deck</button>
+          <button type="button" class="puce" data-v="Touch Portal" aria-pressed="false">Touch Portal</button>
+          <button type="button" class="puce" data-v="Appli sur téléphone" aria-pressed="false">Appli sur téléphone</button>
+          <button type="button" class="puce" data-v="Raccourcis clavier" aria-pressed="false">Raccourcis clavier</button>
+          <button type="button" class="puce" data-v="Rien" aria-pressed="false">Rien</button>
+        </div>
+      </div>
+      <div class="question">
+        <div class="question__libelle" id="q-ecran">Tu as un deuxième écran ?</div>
+        <div class="puces" data-g="ecran" role="group" aria-labelledby="q-ecran">
+          <button type="button" class="puce" data-v="Oui" aria-pressed="false">Oui</button>
+          <button type="button" class="puce" data-v="Oui, tactile" aria-pressed="false">Oui, tactile</button>
+          <button type="button" class="puce" data-v="Non" aria-pressed="false">Non</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="carte" aria-labelledby="titre-qui">
+      <h2 id="titre-qui">Qui es-tu ?</h2>
+      <p class="sous-titre">Facultatif.</p>
+      <div class="deux">
+        <input id="pseudo" maxlength="60" placeholder="Ton pseudo" aria-label="Ton pseudo" autocomplete="nickname">
+        <input id="mail" type="email" maxlength="120" placeholder="Ton adresse mail" aria-label="Ton adresse mail" autocomplete="email">
+      </div>
+      <label class="case"><input type="checkbox" id="recontact"> Tu peux me recontacter pour une place dans la bêta.</label>
+      <div class="piege" aria-hidden="true"><label>Ne pas remplir <input id="site_web" name="site_web" tabindex="-1" autocomplete="off"></label></div>
+    </section>
+
+    <div class="envoi">
+      <button type="button" class="bouton" id="envoyer" disabled>Envoyer mes idées</button>
+      <span class="envoi__aide" id="aide" aria-live="polite">Ajoute au moins une idée.</span>
+    </div>
+    <div class="carte resultat" id="resultat" role="status" hidden></div>
+
+    <p class="idees__mentions">
+      Je lis toutes les idées, mais je ne pourrai pas toutes les réaliser.
+      En envoyant tes idées, tu acceptes que MatCool Games puisse s'en inspirer librement, sans contrepartie.
+      Tes réponses servent uniquement à améliorer MatCool Panel ; ton adresse ne sert qu'à te recontacter si tu as coché la case.
+      Tu peux demander leur suppression à <a href="mailto:contact@matcoolgames.fr">contact@matcoolgames.fr</a>. Pas de cookie, pas de pistage.
+      Détails dans les <a href="/mentions-legales.html#idees">mentions légales</a>.
+    </p>
+  </main>
+
+  <footer class="pied">
+    <p>© 2026 MatCool Games — <a href="/">matcoolgames.fr</a></p>
+  </footer>
+</body>
+</html>

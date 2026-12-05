@@ -1,0 +1,74 @@
+/* Page « liste d'idées » pour MatCool Panel (idees.html et en/ideas.html), d'après la maquette validée du 05/12/2026.
+   Complète styles.css (couleurs, en-tête, pied de page, bouton). */
+.idees { max-width: 52rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; }
+.idees .section__filet { margin-bottom: 1.6rem; }
+.idees__intro { color: var(--texte-doux); margin: 0 0 2rem; max-width: 42rem; }
+.idees__intro b { color: var(--texte); }
+
+.carte { background: var(--carte); border: 1px solid var(--bord); border-radius: 14px; padding: 1.5rem 1.5rem 1.6rem; }
+.carte + .carte { margin-top: 1.25rem; }
+.carte h2 { margin: 0; font-size: 1.15rem; letter-spacing: .1em; text-transform: uppercase; color: #fff; }
+.carte__tete { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; margin-bottom: .6rem; }
+.compte { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--bleu-clair); border: 1px solid var(--bord); border-radius: 99px; padding: .15rem .65rem; }
+
+.types { display: flex; gap: .4rem; margin-left: auto; flex-wrap: wrap; }
+.type, .puce {
+  border: 1px solid var(--bord); background: rgba(10,15,28,.7); color: var(--texte-doux);
+  border-radius: 99px; padding: .3rem .8rem; font: inherit; font-size: .88rem; cursor: pointer;
+  transition: border-color .2s, color .2s, box-shadow .2s;
+}
+.type:hover, .puce:hover { color: #fff; border-color: rgba(77,163,255,.5); }
+.type[aria-pressed="true"], .puce[aria-pressed="true"] {
+  color: #fff; border-color: var(--bleu-clair); background: rgba(31,123,255,.22); box-shadow: 0 0 14px rgba(31,123,255,.25);
+}
+
+.liste { list-style: none; margin: 0; padding: 0; }
+.liste li { display: flex; align-items: center; gap: .7rem; padding: .6rem .2rem; border-bottom: 1px solid rgba(77,163,255,.12); }
+.liste .eti { font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: var(--bleu-clair); border: 1px solid var(--bord); border-radius: 99px; padding: .1rem .55rem; white-space: nowrap; }
+.liste .t { flex: 1; word-break: break-word; color: #fff; }
+.liste button { background: none; border: 0; color: var(--texte-doux); font-size: 1.05rem; cursor: pointer; padding: .15rem .4rem; border-radius: 6px; }
+.liste button:hover { color: #fff; background: rgba(77,163,255,.12); }
+.liste .vide { color: var(--texte-doux); font-style: italic; }
+
+.ajout { margin-top: 1rem; display: flex; border: 1px solid var(--bleu-clair); border-radius: 10px; background: rgba(4,6,12,.6); box-shadow: 0 0 18px rgba(31,123,255,.2); }
+.ajout input { flex: 1; min-width: 0; background: transparent; border: 0; outline: 0; color: #fff; font: inherit; font-size: 1.15rem; padding: .85rem 1rem; }
+.ajout input::placeholder { color: var(--bleu-clair); font-weight: 600; }
+.ajout input:disabled::placeholder { color: var(--texte-doux); font-weight: 400; }
+.ajout button { background: none; border: 0; border-left: 1px solid var(--bord); color: var(--bleu-clair); font: inherit; font-weight: 600; padding: 0 1rem; cursor: pointer; }
+.ajout button:hover { color: #fff; }
+.ajout button:disabled { color: var(--texte-doux); cursor: default; }
+.exemples { font-size: .85rem; color: var(--texte-doux); margin: .6rem 0 0; }
+
+.sous-titre { margin: .2rem 0 1rem; color: var(--texte-doux); font-size: .9rem; }
+.question { margin: .9rem 0; }
+.question__libelle { font-size: .9rem; color: var(--texte-doux); margin-bottom: .4rem; }
+.question__libelle small { opacity: .75; font-size: inherit; }
+.puces { display: flex; flex-wrap: wrap; gap: .4rem; }
+
+.deux { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+.deux input { width: 100%; background: rgba(4,6,12,.6); border: 1px solid var(--bord); border-radius: 8px; color: var(--texte); font: inherit; font-size: .95rem; padding: .6rem .75rem; }
+.deux input:focus { border-color: var(--bleu-clair); outline: 0; }
+.case { display: flex; gap: .55rem; align-items: flex-start; font-size: .9rem; color: var(--texte-doux); margin-top: .8rem; }
+.case input { margin-top: .3rem; }
+.piege { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+.envoi { margin-top: 1.8rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.envoi .bouton { margin-top: 0; font: inherit; font-size: 1.05rem; font-weight: 600; cursor: pointer; }
+.envoi .bouton:disabled { opacity: .45; cursor: default; box-shadow: none; transform: none; }
+.envoi__aide { color: var(--texte-doux); font-size: .85rem; }
+
+.resultat { margin-top: 1.5rem; }
+.resultat[hidden] { display: none; }
+.resultat--ok { border-color: var(--bleu-clair); }
+.resultat--erreur { border-color: rgba(255,120,120,.55); background: rgba(60,18,24,.45); }
+.resultat h2 { margin-bottom: .5rem; }
+.resultat p { margin: 0 0 .6rem; }
+.resultat p:last-child { margin-bottom: 0; }
+
+.idees__mentions { color: var(--texte-doux); font-size: .8rem; margin-top: 1.6rem; line-height: 1.5; }
+
+@media (max-width: 34rem) {
+  .deux { grid-template-columns: 1fr; }
+  .types { margin-left: 0; }
+  .carte { padding: 1.2rem 1.1rem 1.3rem; }
+}

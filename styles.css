@@ -225,3 +225,6 @@ a:hover { color: #fff; }
 @media (max-width: 34rem) {
   .entete nav .langues { padding-left: .9rem; }
 }
+.page-texte h3 { margin: 1.8rem 0 .5rem; font-size: 1rem; color: #fff; scroll-margin-top: 4rem; }
+.page-texte ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+.page-texte li { margin: 0 0 .5rem; }
