@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demander un produit domotique — MatCool Panel — MatCool Games</title>
+  <meta name="description" content="Ton appareil domotique n'est pas dans la liste de MatCool Panel ? Envoie sa marque et son modèle au studio.">
+  <!-- Page ouverte depuis MatCool Panel (« Mon produit n'est pas dans la liste ») : absente du menu, du plan du site et des moteurs. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#04060c">
+  <!-- L'adresse canonique sans paramètre évite que la marque et le modèle partent dans la mesure d'audience. -->
+  <link rel="canonical" href="https://matcoolgames.fr/demande-produit.html">
+  <link rel="icon" type="image/png" href="/assets/favicon-64.png">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/idees.css?v=20261208-1">
+  <script data-goatcounter="https://matcoolgames.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="/langue.js" defer></script>
+  <script src="/demande-produit.js?v=20261208-1" defer></script>
+</head>
+<body>
+  <div class="bandeau-langue" data-proposer="en" hidden>
+    <span lang="en">This page is also available in English.</span>
+    <a href="/en/product-request.html" data-autre-langue hreflang="en" lang="en">English version →</a>
+    <button type="button" class="bandeau-langue__fermer" aria-label="Fermer">×</button>
+  </div>
+  <header class="entete">
+    <div class="entete__contenu">
+      <a class="entete__marque" href="/" aria-label="MatCool Games, retour à l'accueil">
+        <img src="/assets/monogramme.png" alt="" width="240" height="80">
+        <span>MatCool Games</span>
+      </a>
+      <nav aria-label="Langue">
+        <ul>
+          <li class="langues"><span aria-current="true">FR</span><a href="/en/product-request.html" data-autre-langue hreflang="en" lang="en" aria-label="English version">EN</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="idees">
+    <h1 class="section__titre">Demander un produit domotique</h1>
+    <hr class="section__filet">
+    <p class="idees__intro">
+      Ton appareil n'est pas dans la liste de MatCool Panel ? Vérifie sa <b>marque</b> et son <b>modèle</b>, puis clique sur <b>« Envoyer »</b>.
+      Le studio regardera s'il peut être ajouté.
+    </p>
+
+    <section class="carte" aria-labelledby="titre-produit">
+      <h2 id="titre-produit">Ton produit</h2>
+      <p class="sous-titre">Le modèle est souvent écrit sous l'appareil, sur sa boîte ou dans l'application de la marque.</p>
+      <div class="deux">
+        <input id="marque" maxlength="40" placeholder="Marque (ex. : Shelly)" aria-label="Marque" autocomplete="off" required>
+        <input id="modele" maxlength="60" placeholder="Modèle (ex. : Plug M Gen3)" aria-label="Modèle" autocomplete="off" required>
+      </div>
+      <p class="sous-titre" id="infos" style="margin: .8rem 0 0" hidden></p>
+      <div class="piege" aria-hidden="true"><label>Ne pas remplir <input id="site_web" name="site_web" tabindex="-1" autocomplete="off"></label></div>
+    </section>
+
+    <div class="envoi">
+      <button type="button" class="bouton" id="envoyer" disabled>Envoyer</button>
+      <span class="envoi__aide" id="aide" aria-live="polite">Indique la marque et le modèle.</span>
+    </div>
+    <div class="carte resultat" id="resultat" role="status" hidden></div>
+
+    <p class="idees__mentions">
+      Envoyé au studio : la marque, le modèle, la langue et la version du Panel. Rien d'autre.
+      Je ne pourrai pas ajouter tous les produits, mais je lis toutes les demandes.
+      Détails dans les <a href="/mentions-legales.html#demande-produit">mentions légales</a>.
+    </p>
+  </main>
+
+  <footer class="pied">
+    <p>© 2026 MatCool Games — <a href="/">matcoolgames.fr</a></p>
+  </footer>
+</body>
+</html>

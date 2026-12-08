@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a smart home product — MatCool Panel — MatCool Games</title>
+  <meta name="description" content="Your smart home device is not in the MatCool Panel list? Send its brand and model to the studio.">
+  <!-- Page opened from MatCool Panel ("My product is not in the list"): not in the menu, the sitemap or search engines. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#04060c">
+  <!-- Canonical address without parameters, so the brand and model are not sent to the audience measurement. -->
+  <link rel="canonical" href="https://matcoolgames.fr/en/product-request.html">
+  <link rel="icon" type="image/png" href="/assets/favicon-64.png">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/idees.css?v=20261208-1">
+  <script data-goatcounter="https://matcoolgames.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="/langue.js" defer></script>
+  <script src="/demande-produit.js?v=20261208-1" defer></script>
+</head>
+<body>
+  <div class="bandeau-langue" data-proposer="fr" hidden>
+    <span lang="fr">Cette page existe aussi en français.</span>
+    <a href="/demande-produit.html" data-autre-langue hreflang="fr" lang="fr">Version française →</a>
+    <button type="button" class="bandeau-langue__fermer" aria-label="Close">×</button>
+  </div>
+  <header class="entete">
+    <div class="entete__contenu">
+      <a class="entete__marque" href="/en/" aria-label="MatCool Games, back to home">
+        <img src="/assets/monogramme.png" alt="" width="240" height="80">
+        <span>MatCool Games</span>
+      </a>
+      <nav aria-label="Language">
+        <ul>
+          <li class="langues"><a href="/demande-produit.html" data-autre-langue hreflang="fr" lang="fr" aria-label="Version française">FR</a><span aria-current="true">EN</span></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="idees">
+    <h1 class="section__titre">Request a smart home product</h1>
+    <hr class="section__filet">
+    <p class="idees__intro">
+      Your device is not in the MatCool Panel list? Check its <b>brand</b> and <b>model</b>, then click <b>“Send”</b>.
+      The studio will look into adding it.
+    </p>
+
+    <section class="carte" aria-labelledby="titre-produit">
+      <h2 id="titre-produit">Your product</h2>
+      <p class="sous-titre">The model is often written under the device, on its box or in the brand's app.</p>
+      <div class="deux">
+        <input id="marque" maxlength="40" placeholder="Brand (e.g. Shelly)" aria-label="Brand" autocomplete="off" required>
+        <input id="modele" maxlength="60" placeholder="Model (e.g. Plug M Gen3)" aria-label="Model" autocomplete="off" required>
+      </div>
+      <p class="sous-titre" id="infos" style="margin: .8rem 0 0" hidden></p>
+      <div class="piege" aria-hidden="true"><label>Leave empty <input id="site_web" name="site_web" tabindex="-1" autocomplete="off"></label></div>
+    </section>
+
+    <div class="envoi">
+      <button type="button" class="bouton" id="envoyer" disabled>Send</button>
+      <span class="envoi__aide" id="aide" aria-live="polite">Enter the brand and the model.</span>
+    </div>
+    <div class="carte resultat" id="resultat" role="status" hidden></div>
+
+    <p class="idees__mentions">
+      Sent to the studio: the brand, the model, the language and the Panel version. Nothing else.
+      I won't be able to add every product, but I read every request.
+      Details in the <a href="/en/legal-notice.html#product-request">legal notice</a>.
+    </p>
+  </main>
+
+  <footer class="pied">
+    <p>© 2026 MatCool Games — <a href="/en/">matcoolgames.fr</a></p>
+  </footer>
+</body>
+</html>
