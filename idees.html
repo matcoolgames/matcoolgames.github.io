@@ -12,12 +12,12 @@
   <link rel="canonical" href="https://matcoolgames.fr/idees.html">
   <link rel="icon" type="image/png" href="/assets/favicon-64.png">
   <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/idees.css?v=20261205-4">
+  <link rel="stylesheet" href="/idees.css?v=20261208-1">
   <!-- Le ?de= du lien personnalisé est gardé pour l'onglet puis retiré de l'adresse, avant la mesure d'audience. -->
   <script>(function(){try{var d=new URLSearchParams(location.search).get('de');if(d!==null){sessionStorage.setItem('mcp-de',d.trim().slice(0,60));history.replaceState(null,'',location.pathname+location.hash);}}catch(e){}})();</script>
   <script data-goatcounter="https://matcoolgames.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   <script src="/langue.js" defer></script>
-  <script src="/idees.js?v=20261205-5" defer></script>
+  <script src="/idees.js?v=20261208-1" defer></script>
 </head>
 <body>
   <div class="bandeau-langue" data-proposer="en" hidden>
@@ -51,7 +51,8 @@
     <!-- Vraie capture de MatCool Panel (matériel remplacé par des valeurs fictives), toujours en paysage, comme le vrai Panel.
          Un clic ouvre l'image en pleine taille (zoom possible sur téléphone). -->
     <figure class="apercu">
-      <a class="apercu__lien" href="/assets/panel-apercu.png">
+      <a class="apercu__lien" href="/assets/panel-apercu.png" data-largeur="1920" data-hauteur="830"
+         data-legende="Une page pour tes lives : scènes, micro, musique et la santé de ton PC, d'un seul coup d'œil.">
         <picture>
           <source type="image/webp" srcset="/assets/panel-apercu-960.webp 960w, /assets/panel-apercu-1600.webp 1600w" sizes="(min-width: 52rem) 49.5rem, calc(100vw - 2.5rem)" width="1600" height="692">
           <img src="/assets/panel-apercu.png" width="1920" height="830" loading="lazy" decoding="async"
@@ -59,7 +60,30 @@
         </picture>
         <span class="apercu__agrandir" aria-hidden="true">🔍 Agrandir</span>
       </a>
-      <figcaption>Aperçu de MatCool Panel, en préparation : un tableau de bord sur un écran que tu as déjà, avec des boutons d'action et des widgets en direct. Touche ou clique sur l'image pour la voir en grand.</figcaption>
+      <!-- Galerie : d'autres vraies captures (matériel fictif, aucune marque d'édition), ouvertes dans la même visionneuse. -->
+      <ul class="galerie" aria-label="Autres captures de MatCool Panel">
+        <li><a class="galerie__lien" href="/assets/panel-mini.png" data-largeur="1920" data-hauteur="760"
+               data-legende="Le mini Panel reste au bord de l'écran, même sur un seul écran. Deux barres en L, toujours à portée de clic.">
+          <img src="/assets/panel-mini-640.webp" width="640" height="253" loading="lazy" decoding="async"
+               alt="Le mini Panel : une barre de boutons en haut de l'écran et une deuxième barre à gauche, en L.">
+          <span>Mini Panel</span></a></li>
+        <li><a class="galerie__lien" href="/assets/panel-bureau.png" data-largeur="1920" data-hauteur="830"
+               data-legende="Une page pour la journée : tes dossiers, tes sites, l'espace disque et tes notes au même endroit.">
+          <img src="/assets/panel-bureau-640.webp" width="640" height="277" loading="lazy" decoding="async"
+               alt="La page Bureau : listes de tâches, dossiers, sites, espace disque, processeur, mémoire et réseau.">
+          <span>Page Bureau</span></a></li>
+        <li><a class="galerie__lien" href="/assets/panel-edition.png" data-largeur="1920" data-hauteur="924"
+               data-legende="Tout se règle à la souris : glisse, redimensionne, et un clic droit pour modifier, dupliquer ou supprimer.">
+          <img src="/assets/panel-edition-640.webp" width="640" height="308" loading="lazy" decoding="async"
+               alt="Le mode édition : la grille de cases, des tuiles de plusieurs tailles et le menu du clic droit (Modifier, Dupliquer, Supprimer).">
+          <span>Mode édition</span></a></li>
+        <li><a class="galerie__lien" href="/assets/panel-icones.png" data-largeur="998" data-hauteur="608"
+               data-legende="Des centaines d'icônes classées par thème, la couleur de ton choix, ou ta propre image.">
+          <img src="/assets/panel-icones-640.webp" width="640" height="390" loading="lazy" decoding="async"
+               alt="La fenêtre Choisir une icône : recherche, catégories, grille d'icônes et choix des couleurs.">
+          <span>Choix des icônes</span></a></li>
+      </ul>
+      <figcaption>Aperçu de MatCool Panel, en préparation : un tableau de bord sur un écran que tu as déjà, avec des boutons d'action et des widgets en direct. Touche ou clique sur une image pour la voir en grand, puis passe à la suivante avec les flèches.</figcaption>
     </figure>
     <p class="apercu__pourquoi">Comme un deck de boutons, mais sur un écran que tu as déjà. En plus des boutons, il affiche des infos en direct : ton PC, ton réseau, tes notes.</p>
 
