@@ -151,6 +151,8 @@ a:hover { color: #fff; }
   margin: 0 0 .5rem; font-size: 1.15rem; letter-spacing: .1em; text-transform: uppercase; color: #fff;
 }
 .pilier p { margin: 0; color: var(--texte-doux); }
+.pilier__lien { display: inline-block; margin-top: 1rem; color: var(--bleu-clair); font-weight: 600; text-decoration: none; }
+.pilier__lien:hover, .pilier__lien:focus-visible { color: #fff; text-decoration: underline; }
 .pilier__etiquette {
   position: absolute; top: 1.1rem; right: 1.1rem;
   font-size: .7rem; letter-spacing: .14em; text-transform: uppercase;
@@ -223,7 +225,17 @@ a:hover { color: #fff; }
 }
 .bandeau-langue__fermer:hover { color: #fff; }
 @media (max-width: 34rem) {
-  .entete nav .langues { padding-left: .9rem; }
+  .entete nav .langues { padding-left: .7rem; gap: .45rem; }
+  /* Quatre entrées (Le studio, Idées, Contact, FR|EN) : on resserre pour tenir sur une ligne. */
+  .entete nav ul { gap: .8rem; }
+  .entete nav a, .entete nav .langues span[aria-current] { font-size: .75rem; letter-spacing: .06em; white-space: nowrap; }
+}
+@media (max-width: 24rem) {
+  .entete__contenu { padding-left: .9rem; padding-right: .9rem; gap: .6rem; }
+  .entete__marque img { height: 1.3rem; }
+  .entete nav ul { gap: .55rem; }
+  .entete nav .langues { padding-left: .55rem; gap: .35rem; }
+  .entete nav a, .entete nav .langues span[aria-current] { font-size: .7rem; letter-spacing: .02em; }
 }
 .page-texte h3 { margin: 1.8rem 0 .5rem; font-size: 1rem; color: #fff; scroll-margin-top: 4rem; }
 .page-texte ul { margin: 0 0 1rem; padding-left: 1.2rem; }

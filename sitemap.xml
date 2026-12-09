@@ -28,4 +28,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/legal-notice.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/mentions-legales.html"/>
   </url>
+  <url>
+    <loc>https://matcoolgames.fr/idees.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/idees.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/ideas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/idees.html"/>
+  </url>
+  <url>
+    <loc>https://matcoolgames.fr/en/ideas.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/idees.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/ideas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/idees.html"/>
+  </url>
 </urlset>
