@@ -194,7 +194,7 @@ a:hover { color: #fff; }
 .page-texte { max-width: 46rem; margin: 0 auto; padding: 4rem 1.25rem 5rem; }
 .page-texte h2 { margin: 2.5rem 0 .5rem; font-size: 1.15rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; }
 .page-texte p { margin: 0 0 1rem; }
-.page-texte .retour { display: inline-block; margin-top: 2rem; }
+.retour { display: inline-block; margin-top: 2rem; }
 
 @media (max-width: 34rem) {
   .entete__marque span { display: none; }
