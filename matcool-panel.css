@@ -1,0 +1,70 @@
+/* Page de présentation de MatCool Panel (matcool-panel.html et en/matcool-panel.html).
+   Complète styles.css (charte, en-tête, bouton) et idees.css (captures et visionneuse). */
+.panel { max-width: var(--largeur); margin: 0 auto; padding: 4.5rem 1.25rem 4rem; }
+
+.panel-tete { text-align: center; }
+.panel-etat {
+  display: inline-block; margin: 0 0 1.1rem; padding: .25rem .95rem;
+  font-size: .78rem; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--bleu-clair); border: 1px solid rgba(77,163,255,.5); border-radius: 99px;
+}
+.panel-tete .section__titre { margin: 0; font-size: clamp(2.3rem, 7vw, 4.2rem); line-height: 1.15; }
+.panel-accroche { margin: .9rem 0 0; font-size: clamp(1.2rem, 2.6vw, 1.6rem); line-height: 1.4; color: #fff; text-wrap: balance; }
+.panel-intro { max-width: 40rem; margin: 1.1rem auto 0; color: var(--texte-doux); }
+
+/* L'état du logiciel se lit avant la première image. */
+.panel-avis {
+  max-width: 46rem; margin: 2.25rem auto 0; padding: 1.1rem 1.4rem 1.2rem;
+  background: var(--carte); border: 1px solid rgba(77,163,255,.5); border-radius: 14px;
+}
+.panel-avis h2 { margin: 0 0 .35rem; font-size: 1.05rem; color: #fff; }
+.panel-avis p { margin: 0; color: var(--texte); font-size: .97rem; }
+.panel-avis b { color: #fff; }
+
+.panel-vedette { margin: 2.75rem 0 0; }
+.panel-vedette img { box-shadow: 0 0 80px rgba(31,123,255,.3); }
+.panel-vedette figcaption { text-align: center; }
+
+.panel-section { margin-top: 6rem; }
+.panel-atouts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.25rem; }
+.panel-atout { border-top: 1px solid var(--bord); padding-top: 1.1rem; }
+.panel-atout h3 { margin: 0 0 .4rem; font-size: 1.2rem; color: #fff; }
+.panel-atout p { margin: 0; color: var(--texte-doux); }
+
+.panel-bloc { display: grid; grid-template-columns: 5fr 9fr; gap: 2.75rem; align-items: center; }
+.panel-bloc + .panel-bloc { margin-top: 4.5rem; }
+.panel-bloc .apercu { margin: 0; }
+.panel-bloc__sur { margin: 0 0 .3rem; font-size: .92rem; color: var(--bleu-clair); }
+.panel-bloc h3 { margin: 0 0 .7rem; font-size: 1.55rem; line-height: 1.25; color: #fff; text-wrap: balance; }
+.panel-bloc__texte p:last-child { margin: 0; color: var(--texte-doux); }
+/* Sur grand écran, une capture sur deux passe à gauche ; l'ordre de lecture ne change pas. */
+@media (min-width: 60.01rem) {
+  .panel-bloc:nth-of-type(even) { grid-template-columns: 9fr 5fr; }
+  .panel-bloc:nth-of-type(even) .apercu { order: -1; }
+}
+
+/* Le mini Panel : ses quatre positions, en carré sous le texte. */
+.panel-bloc.panel-bloc--large { grid-template-columns: 1fr; gap: 1.5rem; }
+.panel-bloc--large .panel-bloc__texte { max-width: 42rem; }
+.panel-positions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.75rem 1.5rem; }
+.panel-bloc.panel-bloc--large .apercu { order: 0; }
+.panel-decor { margin: 0; font-size: .85rem; color: var(--texte-doux); }
+
+.panel-appel {
+  margin-top: 6rem; padding: 3rem 1.5rem; text-align: center;
+  background: radial-gradient(ellipse 60% 100% at 50% 100%, rgba(31,123,255,.22), transparent 75%), var(--carte);
+  border: 1px solid var(--bord); border-radius: 14px;
+}
+.panel-appel h2 { margin: 0 0 .6rem; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #fff; text-wrap: balance; }
+.panel-appel p { max-width: 36rem; margin: 0 auto .6rem; color: var(--texte-doux); }
+
+@media (max-width: 60rem) {
+  .panel-bloc { grid-template-columns: 1fr; gap: 1.25rem; }
+  .panel-bloc + .panel-bloc { margin-top: 3.25rem; }
+}
+@media (max-width: 44rem) {
+  .panel-positions { grid-template-columns: 1fr; }
+  .panel { padding-top: 3rem; }
+  .panel-atouts { grid-template-columns: 1fr; gap: 1.4rem; }
+  .panel-section, .panel-appel { margin-top: 4rem; }
+}

@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://matcoolgames.fr/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/"/>
   </url>
   <url>
     <loc>https://matcoolgames.fr/en/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/"/>
@@ -30,16 +30,30 @@
   </url>
   <url>
     <loc>https://matcoolgames.fr/idees.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/idees.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/ideas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/idees.html"/>
   </url>
   <url>
     <loc>https://matcoolgames.fr/en/ideas.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/idees.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/ideas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/idees.html"/>
+  </url>
+  <url>
+    <loc>https://matcoolgames.fr/matcool-panel.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/matcool-panel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/matcool-panel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/matcool-panel.html"/>
+  </url>
+  <url>
+    <loc>https://matcoolgames.fr/en/matcool-panel.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matcoolgames.fr/matcool-panel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matcoolgames.fr/en/matcool-panel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matcoolgames.fr/matcool-panel.html"/>
   </url>
 </urlset>
