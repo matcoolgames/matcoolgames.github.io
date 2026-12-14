@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Send feedback — MatCool Panel — MatCool Games</title>
+  <meta name="description" content="A problem, an idea or a question about MatCool Panel? Send your feedback to the studio.">
+  <!-- Page opened from MatCool Panel (☰ menu › “Send feedback…”): not in the menu, the sitemap or search engines. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#04060c">
+  <!-- Canonical address without parameters, so the message and technical details are not sent to the audience measurement. -->
+  <link rel="canonical" href="https://matcoolgames.fr/en/panel-feedback.html">
+  <link rel="icon" type="image/png" href="/assets/favicon-64.png">
+  <link rel="stylesheet" href="/styles.css?v=20261211-1">
+  <link rel="stylesheet" href="/idees.css?v=20261214-1">
+  <script data-goatcounter="https://matcoolgames.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="/langue.js" defer></script>
+  <script src="/retour-panel.js?v=20261214-1" defer></script>
+</head>
+<body>
+  <div class="bandeau-langue" data-proposer="fr" hidden>
+    <span lang="fr">Cette page existe aussi en français.</span>
+    <a href="/retour-panel.html" data-autre-langue hreflang="fr" lang="fr">Version française →</a>
+    <button type="button" class="bandeau-langue__fermer" aria-label="Close">×</button>
+  </div>
+  <header class="entete">
+    <div class="entete__contenu">
+      <a class="entete__marque" href="/en/" aria-label="MatCool Games, back to home">
+        <img src="/assets/monogramme.png" alt="" width="240" height="80">
+        <span>MatCool Games</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li class="langues"><a href="/retour-panel.html" data-autre-langue hreflang="fr" lang="fr" aria-label="Version française">FR</a><span aria-current="true">EN</span></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="idees">
+    <h1 class="section__titre">Send feedback</h1>
+    <hr class="section__filet">
+    <p class="idees__intro">
+      A problem, an idea or a question about MatCool Panel? Read your message over, then click <b>“Send”</b>.
+      I read all feedback.
+    </p>
+
+    <section class="carte" aria-labelledby="titre-retour">
+      <h2 id="titre-retour">Your feedback</h2>
+      <p class="sous-titre" id="infos" hidden></p>
+      <div class="types types--retour" role="group" aria-label="Type of feedback">
+        <button type="button" class="type" data-type="bug" aria-pressed="false">🐞 Something’s wrong</button>
+        <button type="button" class="type" data-type="idee" aria-pressed="false">💡 An idea</button>
+        <button type="button" class="type" data-type="question" aria-pressed="false">❓ A question</button>
+      </div>
+      <textarea id="message" class="zone" rows="6" placeholder="Your message" aria-label="Your message" aria-describedby="compteur"></textarea>
+      <p class="compteur" id="compteur">0 / 600</p>
+
+      <div id="bloc-tech" hidden>
+        <p class="question__libelle">Technical details added by the Panel:</p>
+        <pre class="tech" id="tech"></pre>
+        <label class="case"><input type="checkbox" id="garder-tech" checked> Include these technical details (untick to remove them).</label>
+      </div>
+
+      <p class="question__libelle" style="margin-top: 1.2rem"><label for="mail">Your email, if you’d like a reply <small>(optional)</small></label></p>
+      <input id="mail" class="champ" type="email" maxlength="120" placeholder="name@example.com" autocomplete="email">
+      <div class="piege" aria-hidden="true"><label>Leave empty <input id="site_web" name="site_web" tabindex="-1" autocomplete="off"></label></div>
+    </section>
+
+    <div class="envoi">
+      <button type="button" class="bouton" id="envoyer" disabled>Send</button>
+      <span class="envoi__aide" id="aide" aria-live="polite">Choose the type of feedback.</span>
+    </div>
+    <div class="carte resultat" id="resultat" role="status" hidden></div>
+
+    <p class="idees__mentions">
+      Sent to the studio: your message, the technical details if you keep them, the Panel language and version, and your email if you give it. Nothing else.
+      Details in the <a href="/en/legal-notice.html#panel-feedback">legal notice</a>.
+    </p>
+    <a class="retour" href="/en/">← Back to home</a>
+  </main>
+
+  <footer class="pied">
+    <p>© 2026 MatCool Games — <a href="/en/">matcoolgames.fr</a></p>
+  </footer>
+</body>
+</html>
