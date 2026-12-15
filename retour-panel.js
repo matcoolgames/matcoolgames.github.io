@@ -1,5 +1,6 @@
 // Page « Envoyer un retour » de MatCool Panel (retour-panel.html et en/panel-feedback.html).
-// MatCool Panel l'ouvre déjà remplie : ?type=bug|idee|question&message=…&tech=…&lang=fr|en&version=…
+// MatCool Panel l'ouvre déjà remplie : #type=bug|idee|question&message=…&tech=…&lang=fr|en&version=…
+// Après « # », le navigateur ne transmet rien au serveur. Panel 0.1.2 et avant : « ? » au lieu de « # », toujours accepté.
 // La personne relit, puis clique sur « Envoyer » : l'envoi passe par Web3Forms, qui transmet un mail au studio.
 // Rien n'est envoyé sans ce clic, et rien n'est gardé sur l'appareil. Tout texte est affiché avec textContent.
 (function () {
@@ -60,7 +61,7 @@
 
   // Paramètres posés par le Panel : nettoyés et limités, jamais interprétés comme du HTML.
   // Le message et le détail technique gardent leurs retours à la ligne ; les autres caractères de contrôle sont retirés.
-  var params = new URLSearchParams(location.search);
+  var params = new URLSearchParams(location.hash.slice(1) || location.search);
   var ligne = function (v, max) { return (v || '').replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, max); };
   var lignes = function (v, max) {
     return (v || '').replace(/\r\n?/g, '\n').replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, ' ')
@@ -89,7 +90,7 @@
     if (langueApp) q.set('lang', langueApp);
     if (version) q.set('version', version);
     var s = q.toString();
-    document.querySelectorAll('[data-autre-langue]').forEach(function (a) { a.href = a.getAttribute('href').split('?')[0] + (s ? '?' + s : ''); });
+    document.querySelectorAll('[data-autre-langue]').forEach(function (a) { a.href = a.getAttribute('href').split(/[?#]/)[0] + (s ? '#' + s : ''); });
   }
 
   function choisir(t) {

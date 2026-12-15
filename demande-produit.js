@@ -1,5 +1,5 @@
 // Page « Demander un produit domotique » (demande-produit.html et en/product-request.html).
-// MatCool Panel l'ouvre déjà remplie : ?brand=…&model=…&lang=fr|en&version=…
+// MatCool Panel l'ouvre déjà remplie : #brand=…&model=…&lang=fr|en&version=…
 // L'utilisateur vérifie, puis clique sur « Envoyer » : l'envoi passe par Web3Forms, qui transmet un mail au studio.
 // Rien n'est envoyé sans ce clic, et rien n'est gardé sur l'appareil.
 (function () {
@@ -44,7 +44,9 @@
   var envoyer = $('envoyer'), aide = $('aide'), resultat = $('resultat'), infos = $('infos');
 
   // Paramètres posés par le Panel. Valeurs nettoyées et limitées ; jamais interprétées comme du HTML.
-  var params = new URLSearchParams(location.search);
+  // Elles sont après « # », que le navigateur ne transmet pas au serveur (« ? » : Panel 0.1.2 et avant, toujours accepté).
+  var contenu = location.hash.slice(1) || location.search.slice(1);
+  var params = new URLSearchParams(contenu);
   var propre = function (v, max) { return (v || '').replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, max); };
   marque.value = propre(params.get('brand'), 40);
   modele.value = propre(params.get('model'), 60);
@@ -55,8 +57,8 @@
   if (depuisPanel) { infos.textContent = T.infos(version); infos.hidden = false; }
 
   // Le lien vers l'autre langue garde la marque, le modèle et la version.
-  if (location.search) {
-    document.querySelectorAll('[data-autre-langue]').forEach(function (a) { a.href = a.getAttribute('href').split('?')[0] + location.search; });
+  if (contenu) {
+    document.querySelectorAll('[data-autre-langue]').forEach(function (a) { a.href = a.getAttribute('href').split(/[?#]/)[0] + '#' + contenu; });
   }
 
   var envoye = false;
